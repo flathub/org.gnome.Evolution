@@ -1,7 +1,7 @@
 {
         "app-id": "org.gnome.Evolution",
         "runtime": "org.gnome.Platform",
-        "runtime-version": "50",
+        "runtime-version": "51",
         "sdk": "org.gnome.Sdk",
         "command": "evolution",
         "rename-icon": "evolution",
@@ -22,6 +22,7 @@
             "--socket=wayland",
             "--socket=pulseaudio",
             "--device=dri",
+            "--socket=gpg-agent",
             "--socket=pcsc",
             "--talk-name=org.gnome.OnlineAccounts",
             "--talk-name=org.freedesktop.Notifications",
@@ -64,8 +65,8 @@
                 "sources": [
                     {
                         "type": "archive",
-                        "url": "https://github.com/libical/libical/releases/download/v4.0.5/libical-4.0.5.tar.gz",
-                        "sha256": "cc09a3ac41d60e6144e644bd3fcf97d47106d659c4a0b8965102581401e67c9c"
+                        "url": "https://github.com/libical/libical/releases/download/v4.0.8/libical-4.0.8.tar.gz",
+                        "sha256": "cd486bb3ece8256c34f1a236e174992c66ecb46b592a65f3f55d24d49eb66a5d"
                      }   
                 ]
             },
@@ -84,8 +85,8 @@
 			"sources": [
 				{
 					"type": "archive",
-					"url": "https://download.gnome.org/sources/gspell/1.14/gspell-1.14.4.tar.xz",
-					"sha256": "e73a89d68c70f8748aefb6b0f5cfdfec3ff173cf4449837fd6cb17d1e9fcf486"
+					"url": "https://download.gnome.org/sources/gspell/1.14/gspell-1.14.6.tar.xz",
+					"sha256": "d02a6f1ff3cf324798f184062a6777302ef4b325deab277d8469d3816c69282d"
 				}
 			]
             },
@@ -214,8 +215,8 @@
                 "sources": [
                     {
                         "type": "archive",
-                        "url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.15.tgz",
-                        "sha512": "33f75c41eb4c61e9ba1995e72b7c20b277b252a9c059b0a9f5a07abd70a0436423c537ba016e385a983b6d6f5d15fbef1e72b64833765511dafcaea9d3084ff0"
+                        "url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.16.tgz",
+                        "sha512": "7e932d77618f22d4907aaa276f99a97b80151423895d99b0edcde7f755b597a3ccaa5fac050e88b7cf39101d1ab0cd2bc9627994a2e58149c10962cc137229d6"
                     },
      
                     {
@@ -257,8 +258,8 @@
                 "sources": [
                     {
                         "type": "archive",
-                        "url": "https://download.gnome.org/sources/evolution-data-server/3.62/evolution-data-server-3.62.1.tar.xz",
-                        "sha256": "b75c823445d7d30bca797eee929809e8d389abbb8d471f68ae2af60972779f26"
+                        "url": "https://download.gnome.org/sources/evolution-data-server/3.62/evolution-data-server-3.62.2.tar.xz",
+                        "sha256": "7872fc206b682e8fd8899bb251ad8790704f7b84f3bade48700051333573253d"
                     }
                 ],
                 "post-install": [
@@ -278,7 +279,7 @@
 				{
 					"type": "git",
 					"url": "https://gitlab.com/bogofilter/bogofilter.git",
-					"commit": "4ac3f83c7c0ce2eaa98331a72ecc03bd4422d091"
+					"commit": "d53111fce6cfcfeac9e25eb6335a3fc2eb8b8c84"
 				}
 			]
 		},
@@ -330,8 +331,8 @@
                 "sources": [
                     {
                         "type": "archive",
-                        "url": "https://download.gnome.org/sources/evolution/3.62/evolution-3.62.1.tar.xz",
-                        "sha256": "b974cdd0392c167ea9fc2f9f2f8fab8ab7782c3c839db9a281ae9b635dc1a53c"
+                        "url": "https://download.gnome.org/sources/evolution/3.62/evolution-3.62.2.tar.xz",
+                        "sha256": "7940f3e465574e65ce8e3235a29d53c0e549341e16a6a82174f255e33d18cfa7"
                     },                    
                     {
 					"type": "shell",
@@ -416,8 +417,8 @@
                 "sources": [
                     {
                         "type": "archive",
-                        "url": "https://www.cabextract.org.uk/libmspack/libmspack-0.11alpha.tar.gz",
-                        "sha256": "70dd1fb2f0aecc36791b71a1e1840e62173079eadaa081192d1c323a0eeea21b",
+                        "url": "https://www.cabextract.org.uk/libmspack/libmspack-0.12alpha.tar.gz",
+                        "sha256": "1834d1079a6e8db9546fa95d3a1fc2cf676124a8a60bbdd7f30b2db4eb4ad683",
                         "disable-http-decompression": true
                     }
                 ]
@@ -429,8 +430,8 @@
                 "sources": [
                     {
                         "type": "archive",
-                        "url": "https://download.gnome.org/sources/evolution-ews/3.62/evolution-ews-3.62.1.tar.xz",
-                        "sha256": "4b525480387b094c30122e33d3bed83c0d849d3b94dc7a8655945a79f703853d"
+                        "url": "https://download.gnome.org/sources/evolution-ews/3.62/evolution-ews-3.62.2.tar.xz",
+                        "sha256": "34ec9a82518ff91ea352193241e81827b384c75767fcad52a15a1c328e4c21ee"
                     }
                     ],
                 "post-install": [
