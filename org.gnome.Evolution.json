@@ -216,6 +216,10 @@
                     {
                         "type": "archive",
                         "url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.16.tgz",
+                        "mirror-urls": [
+                            "https://eu.mirror.ionos.com/software/openldap/openldap-release/openldap-2.6.16.tgz",
+                            "http://distcache.freebsd.org/ports-distfiles/openldap-2.6.16.tgz"
+                        ],
                         "sha512": "7e932d77618f22d4907aaa276f99a97b80151423895d99b0edcde7f755b597a3ccaa5fac050e88b7cf39101d1ab0cd2bc9627994a2e58149c10962cc137229d6"
                     },
      
