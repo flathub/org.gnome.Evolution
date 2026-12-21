@@ -372,7 +372,7 @@
 						"   LINES=$(gdbus call --session --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.ListNames | grep @SOURCES_SERVICE@ | wc -l)",
 						"   if [ \"${LINES}\" = \"0\" ]; then",
 						"      /app/libexec/evolution-source-registry &",
-						"      gdbus wait --session --timeout=1@TIMEOUTMULT@ @SOURCES_SERVICE@",
+						"      gdbus wait --session --timeout=30@TIMEOUTMULT@ @SOURCES_SERVICE@",
 						"   fi",
 						"",
 						"   LINES=$(gdbus call --session --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.ListNames | grep @ADDRESSBOOK_SERVICE@ | wc -l)",
